@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body class="transition-colors duration-500 bg-gray-100 text-gray-900 flex flex-col items-center justify-center h-screen">
+    <button onclick="toggleMode()" id="modeBtn" class="absolute top-10 right-10 p-3 bg-white dark:bg-gray-800 shadow-lg rounded-full hover:scale-110 transition-all">
+        🌙
+    </button>
+
+    <div class="bg-white dark:bg-gray-800 p-12 rounded-[40px] shadow-2xl border-4 border-blue-500 dark:border-blue-400 text-center transition-all duration-500">
+        <h2 class="text-blue-500 font-semibold uppercase tracking-widest mb-4">Hozirgi Vaqt</h2>
+        
+        <div class="flex items-center justify-center space-x-4">
+            <div class="text-6xl md:text-8xl font-black tabular-nums dark:text-white" id="clock">
+                00:00:00
+            </div>
+        </div>
+
+        <div class="mt-4 text-gray-500 dark:text-gray-400 font-medium text-xl" id="date">
+            Dushanba, 30-Mart, 2026
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
